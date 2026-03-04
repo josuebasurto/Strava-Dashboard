@@ -1,0 +1,5 @@
+{
+  "name": "Strava Dashboard",
+  "description": "Visualiza tus carreras en un mapa, calendario, estadísticas de deportes, latidos y clima.",
+  "requestFramePermissions": []
+}
